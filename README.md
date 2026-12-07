@@ -46,7 +46,6 @@ The full report documents two end-to-end operational workflows running across VI
 * **On-Demand Visual Equipment Check:** Operators trigger a `Check` directly from the WMS interface; VILS locates the target via PTZ cameras, confirms identity (`identity_confirmed`), and returns an annotated image with the bounding box.
 * **Automatic Location Update:** When VILS detects an identified unit (e.g., `sim-10`, ArUco Marker `9`) in a new warehouse zone (`C1L2` → `C1L3`), VCS validates the observation and automatically updates the WMS record and movement history.
 
-![Equipment Check Demo](docs/equipment_check.png)
 
 *For the complete VILS processing pipeline, before/after WMS records, and development roadmap (multi-camera coordination, OCR fallback, temporal verification), see the **[Full Technical Report (PDF)](./VILS_VCS_WMS_Report_2026.pdf)**.*
 
