@@ -11,7 +11,6 @@
 > **Why is the source code not included?**  
 > - **Proprietary & Commercial IP:** The codebase is part of an active industrial deployment and is protected by confidentiality and intellectual property agreements.  
 > - **Operational Security:** Publishing internal API endpoints, camera calibration parameters, PTZ preset configurations, and warehouse infrastructure details would pose security risks to live client operations.  
-> - **Data Privacy:** Production datasets, live camera feeds, and internal equipment records cannot be shared publicly.  
 >  
 > *All architectural diagrams, workflows, and demonstration results are documented in the attached PDF report using approved demonstration captures.*
 
